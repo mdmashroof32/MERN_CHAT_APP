@@ -2,8 +2,6 @@
 
 A real-time chat application built with the MERN (MongoDB, Express, React, Node.js) stack, Socket.io, and Chakra UI.
 
-## Demo Video
-https://youtu.be/Rox2xvtveBo
 
 ## Features
 
@@ -26,7 +24,7 @@ https://youtu.be/Rox2xvtveBo
 
 To run the chat app locally, follow these steps:
 
-1. Clone the repository: <code>git clone https://github.com/PoorvKumar/MERN-ChatApp.git</code>
+1. Clone the repository: <code>git clone https://github.com/mdmashroof32/MERN_CHAT_APP.git</code>
 2. Navigate to the project directory: <code>cd MERN-ChatApp</code>
 3. Install dependencies(in both backened and frontend): <code>npm install</code> 
 4. Set up the environment variables:
